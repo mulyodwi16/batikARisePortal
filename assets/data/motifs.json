@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-14T18:45:44.484Z",
+  "generatedAt": "2026-12-11T15:00:24.607Z",
   "source": "playfab:MOTIF_LIST",
   "items": [
     {
@@ -109,6 +109,24 @@
       "thumb": "assets/batik/thumb/gembili-wonokromo-motif-f3d5a6.webp",
       "artistId": "FFAAD4E1B5D84A2A",
       "createdAt": "2026-11-14T18:38:59.730Z"
+    },
+    {
+      "batikId": "59a196d8-541a-42cb-b881-eba71e5c35ad",
+      "nama": "Batik Modern",
+      "deskripsi": "Lorem Ipsum dolor sit amet",
+      "image": "assets/batik/batik-modern-495ef3.jpg",
+      "thumb": "assets/batik/thumb/batik-modern-495ef3.webp",
+      "artistId": "5495773DDE1253EF",
+      "createdAt": "2026-11-26T11:02:04.041Z"
+    },
+    {
+      "batikId": "2d54276d-c82e-421e-a457-2795396df04b",
+      "nama": "batik modern",
+      "deskripsi": "lorem ipsum",
+      "image": "assets/batik/batik-modern-bc4c31.jpg",
+      "thumb": "assets/batik/thumb/batik-modern-bc4c31.webp",
+      "artistId": "BD3051DC899C338A",
+      "createdAt": "2026-12-10T10:05:11.772Z"
     }
   ]
 }
