@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T15:00:24.607Z",
+  "generatedAt": "2026-12-13T18:33:20.974Z",
   "source": "playfab:MOTIF_LIST",
   "items": [
     {
@@ -127,6 +127,24 @@
       "thumb": "assets/batik/thumb/batik-modern-bc4c31.webp",
       "artistId": "BD3051DC899C338A",
       "createdAt": "2026-12-10T10:05:11.772Z"
+    },
+    {
+      "batikId": "3086a070-0baf-4456-970b-63eef17b17b9",
+      "nama": "bluery",
+      "deskripsi": "ayayaa",
+      "image": "assets/batik/bluery-889c9a.jpg",
+      "thumb": "assets/batik/thumb/bluery-889c9a.webp",
+      "artistId": "BD3051DC899C338A",
+      "createdAt": "2026-12-11T23:01:34.643Z"
+    },
+    {
+      "batikId": "dfc8b95a-79af-495f-a66b-ecc29b8b61ac",
+      "nama": "test up",
+      "deskripsi": "dudung padudung ooyyy",
+      "image": "assets/batik/test-up-48002d.jpg",
+      "thumb": "assets/batik/thumb/test-up-48002d.webp",
+      "artistId": "BD3051DC899C338A",
+      "createdAt": "2026-12-11T23:12:02.287Z"
     }
   ]
 }
