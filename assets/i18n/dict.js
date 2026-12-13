@@ -8,7 +8,7 @@
 //   - nama & deskripsi motif (nama budaya + tulisan Batik Artist)
 //   - nama anggota tim peneliti
 //   - "batikARise", "Politeknik Elektronika Negeri Surabaya", "ARCore",
-//     "SAM2", "OpenCV", "ISEN-ISEN", "ELEMENTS", "Android 8.0+", versi "3.0"
+//     "SAM2", "OpenCV", "ISEN-ISEN", "ELEMENTS", "Android 8.0+", versi "3.1"
 //   - teks yang identik di kedua bahasa (biarkan di markup, mis. "Android 8.0+ (API 26)")
 //
 // Kunci bersuffiks _one/_other dipilih Intl.PluralRules. Bahasa Indonesia tidak
@@ -37,7 +37,7 @@ window.I18N = {
         'hero.titleLead': 'Kenali motif batik lewat',
         'hero.titleAccent': 'kamera ponselmu',
         'hero.lead': 'batikARise mengenali motif batik dari kamera menggunakan ARCore, mengajakmu menggambar ulang motifnya langsung di ruang nyata lalu menilai hasilnya, dan membongkar elemen batik jadi bahan desain baru.',
-        'hero.ctaDownload': 'Unduh APK versi 3.0',
+        'hero.ctaDownload': 'Unduh APK versi 3.1',
         'hero.ctaFeatures': 'Lihat fitur',
         'hero.pillArcore': 'Perlu ARCore & kamera',
         'hero.pillGuest': 'Bisa masuk sebagai tamu',
@@ -188,7 +188,7 @@ window.I18N = {
         'hero.titleLead': 'Recognise batik motifs with',
         'hero.titleAccent': 'your phone camera',
         'hero.lead': 'batikARise recognises batik motifs through your camera using ARCore, invites you to redraw them right in physical space and scores the result, then takes batik elements apart into material for new designs.',
-        'hero.ctaDownload': 'Download APK v3.0',
+        'hero.ctaDownload': 'Download APK v3.1',
         'hero.ctaFeatures': 'See features',
         'hero.pillArcore': 'Requires ARCore & camera',
         'hero.pillGuest': 'Guest sign-in available',
